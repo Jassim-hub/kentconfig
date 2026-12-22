@@ -1,8 +1,10 @@
 {
   "trailer_mode": {
     "enabled": true,
-    "message": "Kent movies",
+    "message": "Kent movies is currently in preview mode. Full streaming will be available soon!",
     "scheduled_end_time": ""
   },
+  "android_download_url": "https://play.google.com/store/apps/details?id=com.kenttranslated.kent_translated",
+  "ios_download_url": "",
   "last_updated": "2026-12-21T00:00:00Z"
 }
