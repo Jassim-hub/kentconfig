@@ -1,6 +1,6 @@
 {
   "trailer_mode": {
-    "enabled": false,
+    "enabled": true,
     "message": "Kent movies",
     "scheduled_end_time": ""
   },
