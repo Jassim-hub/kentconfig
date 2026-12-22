@@ -1,7 +1,7 @@
 {
   "trailer_mode": {
-    "enabled": true,
-    "message": "Kent movies is currently in preview mode. Full streaming will be available soon!",
+    "enabled": false,
+    "message": "Kent movies",
     "scheduled_end_time": ""
   },
   "last_updated": "2026-12-21T00:00:00Z"
